@@ -14,7 +14,7 @@ _Code_ : https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/task
 _Screenshot_ : 
 https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/Task%201.png
 
-**Task 2: **
+**Task 2** : 
 
 _Code_ : https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/task2.py
 
