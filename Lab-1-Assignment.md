@@ -1,22 +1,22 @@
 **ICE2 Game Board:**
 
-Code : https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/board.py
+_Code_ : https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/board.py
 
-Screenshot : 
+_Screenshot_ : 
 https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/Board.png
 
 **Lab 1 Assignment**
 
-**Task 1 : **
+**Task 1** : 
 
-_Code:_ https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/task1.py
+_Code_ : https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/task1.py
 
-_Screenshot : _
+_Screenshot_ : 
 https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/Task%201.png
 
 **Task 2: **
 
-_Code _: https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/task2.py
+_Code_ : https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/task2.py
 
 _Screenshots:_
 https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/Task%202(1).png
