@@ -23,7 +23,7 @@ https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/Lab2%20-%202.
 **Screenshot** : 
 https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/Lab2%20-%203.JPG
 
-4.Using Numpy create random vector of size 15and replace the maximum value by 100.
+4.Using Numpy create random vector of size 15 and replace the maximum value by 100.
 
 **CODE** : https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/LabAssignment2%20-%204.py
 
