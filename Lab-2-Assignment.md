@@ -6,7 +6,7 @@ Sample Output: again and hello makes perfect practice world
 **CODE** : https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/LabAssignment2%20-%201.py
 
 **Screenshot** : 
-https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/master/Lab2%20-%201.JPG
+CS490-Python-Fall2017/Lab2 - 1.JPG
 
 2. With any given number n, Write a program to generate a dictionary that contains (k, k*k) .
 Print the dictionary generated and the series should include both 1 and k.
