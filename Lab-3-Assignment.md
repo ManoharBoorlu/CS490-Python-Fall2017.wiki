@@ -34,8 +34,8 @@ Dataset : Diabetes
 CODE : https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/Lab-Assignment-3/LA3/3.py
 
 Output : 
-Linear Accuracy : 0.015037593985
-RBF Accuracy : 0.00751879699248
+ Linear Accuracy : 0.015037593985
+ RBF Accuracy : 0.00751879699248
 
 Screenshot:
 ![](https://github.com/ManoharBoorlu/CS490-Python-Fall2017/blob/Lab-Assignment-3/LA3/3.JPG)
