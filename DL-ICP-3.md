@@ -1,4 +1,3 @@
-Deep Learning ICP 3
 
 Used to Code - **word2vec.py** from SourceCode
 
